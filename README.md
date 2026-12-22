@@ -1,3 +1,14 @@
+# Skycast
+
+A React weather app built with Vite. Run these commands from the project root with Node.js and npm installed.
+
+```sh
+npm ci
+npm run dev
+```
+
+Open the local URL printed by Vite. Before publishing, run `npm run lint` and `npm run build`, then use `npm run preview` to inspect the production build.
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
